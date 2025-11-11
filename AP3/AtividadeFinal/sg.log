@@ -1,0 +1,52 @@
+{
+    "GroupId": "sg-0225ac3b43cd1aa74",
+    "SecurityGroupArn": "arn:aws:ec2:us-east-1:218703324703:security-group/sg-0225ac3b43cd1aa74"
+}
+{
+    "Return": true,
+    "SecurityGroupRules": [
+        {
+            "SecurityGroupRuleId": "sgr-0f4e1a94a55d5ee3d",
+            "GroupId": "sg-0225ac3b43cd1aa74",
+            "GroupOwnerId": "218703324703",
+            "IsEgress": false,
+            "IpProtocol": "tcp",
+            "FromPort": 80,
+            "ToPort": 80,
+            "CidrIpv4": "0.0.0.0/0",
+            "SecurityGroupRuleArn": "arn:aws:ec2:us-east-1:218703324703:security-group-rule/sgr-0f4e1a94a55d5ee3d"
+        }
+    ]
+}
+{
+    "Return": true,
+    "SecurityGroupRules": [
+        {
+            "SecurityGroupRuleId": "sgr-0f614f43ed2a6027f",
+            "GroupId": "sg-0225ac3b43cd1aa74",
+            "GroupOwnerId": "218703324703",
+            "IsEgress": false,
+            "IpProtocol": "tcp",
+            "FromPort": 22,
+            "ToPort": 22,
+            "CidrIpv4": "0.0.0.0/0",
+            "SecurityGroupRuleArn": "arn:aws:ec2:us-east-1:218703324703:security-group-rule/sgr-0f614f43ed2a6027f"
+        }
+    ]
+}
+{
+    "Return": true,
+    "SecurityGroupRules": [
+        {
+            "SecurityGroupRuleId": "sgr-035f7775e1d74b8d5",
+            "GroupId": "sg-0225ac3b43cd1aa74",
+            "GroupOwnerId": "218703324703",
+            "IsEgress": false,
+            "IpProtocol": "tcp",
+            "FromPort": 443,
+            "ToPort": 443,
+            "CidrIpv4": "0.0.0.0/0",
+            "SecurityGroupRuleArn": "arn:aws:ec2:us-east-1:218703324703:security-group-rule/sgr-035f7775e1d74b8d5"
+        }
+    ]
+}

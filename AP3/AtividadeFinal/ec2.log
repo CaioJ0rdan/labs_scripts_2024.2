@@ -1,0 +1,125 @@
+{
+    "ReservationId": "r-057760bafc79e1a2c",
+    "OwnerId": "218703324703",
+    "Groups": [],
+    "Instances": [
+        {
+            "Architecture": "x86_64",
+            "BlockDeviceMappings": [],
+            "ClientToken": "827fe811-6490-4733-9002-49943003f548",
+            "EbsOptimized": false,
+            "EnaSupport": true,
+            "Hypervisor": "xen",
+            "NetworkInterfaces": [
+                {
+                    "Attachment": {
+                        "AttachTime": "2025-02-20T23:12:13+00:00",
+                        "AttachmentId": "eni-attach-0ac4e1e05dc42c534",
+                        "DeleteOnTermination": true,
+                        "DeviceIndex": 0,
+                        "Status": "attaching",
+                        "NetworkCardIndex": 0
+                    },
+                    "Description": "",
+                    "Groups": [
+                        {
+                            "GroupId": "sg-0225ac3b43cd1aa74",
+                            "GroupName": "SecurityGroup_Lab12"
+                        }
+                    ],
+                    "Ipv6Addresses": [],
+                    "MacAddress": "12:db:cb:eb:a9:31",
+                    "NetworkInterfaceId": "eni-08d74fe9ef6edc41a",
+                    "OwnerId": "218703324703",
+                    "PrivateDnsName": "ip-172-31-87-216.ec2.internal",
+                    "PrivateIpAddress": "172.31.87.216",
+                    "PrivateIpAddresses": [
+                        {
+                            "Primary": true,
+                            "PrivateDnsName": "ip-172-31-87-216.ec2.internal",
+                            "PrivateIpAddress": "172.31.87.216"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Status": "in-use",
+                    "SubnetId": "subnet-0e3e2db566a470dd3",
+                    "VpcId": "vpc-0a5de9255ee091db7",
+                    "InterfaceType": "interface"
+                }
+            ],
+            "RootDeviceName": "/dev/sda1",
+            "RootDeviceType": "ebs",
+            "SecurityGroups": [
+                {
+                    "GroupId": "sg-0225ac3b43cd1aa74",
+                    "GroupName": "SecurityGroup_Lab12"
+                }
+            ],
+            "SourceDestCheck": true,
+            "StateReason": {
+                "Code": "pending",
+                "Message": "pending"
+            },
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "Lab12-CAIOJORDAN"
+                }
+            ],
+            "VirtualizationType": "hvm",
+            "CpuOptions": {
+                "CoreCount": 1,
+                "ThreadsPerCore": 1
+            },
+            "CapacityReservationSpecification": {
+                "CapacityReservationPreference": "open"
+            },
+            "MetadataOptions": {
+                "State": "pending",
+                "HttpTokens": "required",
+                "HttpPutResponseHopLimit": 2,
+                "HttpEndpoint": "enabled",
+                "HttpProtocolIpv6": "disabled",
+                "InstanceMetadataTags": "disabled"
+            },
+            "EnclaveOptions": {
+                "Enabled": false
+            },
+            "BootMode": "uefi-preferred",
+            "PrivateDnsNameOptions": {
+                "HostnameType": "ip-name",
+                "EnableResourceNameDnsARecord": false,
+                "EnableResourceNameDnsAAAARecord": false
+            },
+            "MaintenanceOptions": {
+                "AutoRecovery": "default"
+            },
+            "CurrentInstanceBootMode": "legacy-bios",
+            "InstanceId": "i-0e113b55822bc3849",
+            "ImageId": "ami-04b4f1a9cf54c11d0",
+            "State": {
+                "Code": 0,
+                "Name": "pending"
+            },
+            "PrivateDnsName": "ip-172-31-87-216.ec2.internal",
+            "PublicDnsName": "",
+            "StateTransitionReason": "",
+            "KeyName": "vockey",
+            "AmiLaunchIndex": 0,
+            "ProductCodes": [],
+            "InstanceType": "t2.micro",
+            "LaunchTime": "2025-02-20T23:12:13+00:00",
+            "Placement": {
+                "GroupName": "",
+                "Tenancy": "default",
+                "AvailabilityZone": "us-east-1d"
+            },
+            "Monitoring": {
+                "State": "disabled"
+            },
+            "SubnetId": "subnet-0e3e2db566a470dd3",
+            "VpcId": "vpc-0a5de9255ee091db7",
+            "PrivateIpAddress": "172.31.87.216"
+        }
+    ]
+}
